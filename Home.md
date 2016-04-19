@@ -1,4 +1,4 @@
-Welcome to the kyp wiki!
+Welcome to the Kerbal Yellow Pages wiki!
 
 Hey folks! Avid/Ravid KSP player here =)
 
